@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Tic-Tac-Toe",
+  "description": "A sleek and responsive Tic-Tac-Toe web application built with React and Tailwind CSS. It features two game modes: Player vs Player and Player vs a strategic AI. The app includes a scoreboard and visually highlights winning moves.",
+  "requestFramePermissions": []
+}
